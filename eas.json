@@ -1,0 +1,24 @@
+{
+  "cli": {
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_BASE_URL": "https://starthubapi-dev.azurewebsites.net/",
+        "EXPO_PUBLIC_USE_MOCK": "true"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_API_BASE_URL": "https://starthubapi-dev.azurewebsites.net/",
+        "EXPO_PUBLIC_USE_MOCK": "false"
+      }
+    }
+  }
+}
